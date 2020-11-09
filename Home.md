@@ -1,6 +1,6 @@
 Welcome to the europa-square wiki!
 
-#### Tasklist
+## Tasklist
 - [ ] Selezione camera frontale o posteriore
 - [ ] Scattare foto (screenshot)
 - [ ] Gestione video (come texture, interattività, iframe, caricamento via url)
