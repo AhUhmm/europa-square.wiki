@@ -20,3 +20,4 @@ MDN WebAPI [MediaTrackConstraints.facingMode](https://developer.mozilla.org/en-U
 
 #### Screenshot
 
+Screenshot not working correctly ----> [#358](https://github.com/jeromeetienne/AR.js/issues/358#issuecomment-716137205)
