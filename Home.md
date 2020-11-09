@@ -14,7 +14,7 @@ Upgrade Browser or use a Polyfill --> [#96](https://github.com/jeromeetienne/AR.
 
 Automatic Camera Selection -------> [#178](https://github.com/jeromeetienne/AR.js/issues/178) , [#180](https://github.com/jeromeetienne/AR.js/pull/180)
 
-Fonte: Front and Retro Camera issues [#248](https://github.com/jeromeetienne/AR.js/issues/248)
+> Fonte: Front and Retro Camera issues [#248](https://github.com/jeromeetienne/AR.js/issues/248)
 
 MDN WebAPI [MediaTrackConstraints.facingMode](https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackConstraints/facingMode)
 
