@@ -1,10 +1,10 @@
 Welcome to the europa-square wiki!
 
 ## Tasklist
-- [ ] Selezione camera frontale o posteriore
-- [ ] Scattare foto (screenshot)
-- [ ] Gestione video (come texture, interattività, iframe, caricamento via url)
-- [ ] Gestione superfici gltf
+- [x] Selezione camera frontale o posteriore
+- [x] Scattare foto (screenshot)
+- [x] Gestione video (come texture, interattività, iframe, caricamento via url)
+- [x] Gestione superfici gltf
 
 #### Gestire le camere (fronte/retro)
 
