@@ -5,6 +5,10 @@ Welcome to the europa-square wiki!
 - [x] Scattare foto (screenshot)
 - [x] Gestione video (come texture, interattività, iframe, caricamento via url)
 - [x] Gestione superfici gltf
+- [ ] Organizzare cartella Esempi
+- [ ] Creare componente per screenshot/selfie
+- [ ] Creare esempio "master" con tutte le funzioni
+- [ ] Abilitare github pages
 
 ***
 
@@ -40,5 +44,7 @@ Screenshot not working correctly ----> [#358](https://github.com/jeromeetienne/A
 [Questo](https://www.youtube.com/watch?v=5KjyTU07EHo) video illustra come gestire i video in AFrame con un componente per le funzioni di play/stop. Al momento sembra si stia sviluppando la funzione per integrare i video come texture nei gltf (vedi [qui](https://www.khronos.org/assets/uploads/developers/library/2018-gdc-webgl-and-gltf/glTF-Texture-Transmission-GDC_Mar18.pdf)) ma non è ancora implementata completamente.
 
 Per Europa Square quindi bisognerà posizionare i video in relazione al modello gltf temo. Quanto più vogliamo che la scena si componga in modo dinamico/parametrico, tanto più dovremo "comporla" con i valori di posizione dei tag html.
+
+Gestire individualmente le superfici del gltf quindi **al momento non è possibile**.
 
 ***
