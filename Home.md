@@ -6,7 +6,13 @@ Welcome to the europa-square wiki!
 - [x] Gestione video (come texture, interattività, iframe, caricamento via url)
 - [x] Gestione superfici gltf
 
+***
+
 #### Gestire le camere (fronte/retro)
+
+Sembra ci siano vari modi per gestire le camere. Il più affidabile al momento è quello di Fabio Cortés, uno dei membri della community di AR.js che utilizza il sistema dei componenti. Il progetto funzionante è visibile [qui](https://github.com/fcor/arjs-switch-cam)
+
+Altre risorse valide ma no aggiornate sono:
 
 Front or Rear Camera Selection ----> [#86](https://github.com/jeromeetienne/AR.js/issues/86)
 
@@ -16,8 +22,14 @@ Automatic Camera Selection -------> [#178](https://github.com/jeromeetienne/AR.j
 
 > Fonte: Front and Retro Camera issues [#248](https://github.com/jeromeetienne/AR.js/issues/248)
 
-MDN WebAPI [MediaTrackConstraints.facingMode](https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackConstraints/facingMode)
+Qui di seguito il sistema standard di gestione delle camere con l'API Mozilla.
+
+> MDN WebAPI [MediaTrackConstraints.facingMode](https://developer.mozilla.org/en-US/docs/Web/API/MediaTrackConstraints/facingMode)
+
+***
 
 #### Screenshot
+
+La soluzione estratta da questa issue funziona. Il codice per ora è nella cartella esempi 
 
 Screenshot not working correctly ----> [#358](https://github.com/jeromeetienne/AR.js/issues/358#issuecomment-716137205)
