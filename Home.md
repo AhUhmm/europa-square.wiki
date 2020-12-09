@@ -45,6 +45,6 @@ Screenshot not working correctly ----> [#358](https://github.com/jeromeetienne/A
 
 Per Europa Square quindi bisognerà posizionare i video in relazione al modello gltf temo. Quanto più vogliamo che la scena si componga in modo dinamico/parametrico, tanto più dovremo "comporla" con i valori di posizione dei tag html.
 
-Gestire individualmente le superfici del gltf quindi **al momento non è possibile**.
+Gestire individualmente o in maniera dinamica le superfici del gltf quindi **al momento non è possibile**. Un funzionamento del fenere è ottenibile solamente usando le forme primitive di aframe.
 
 ***
