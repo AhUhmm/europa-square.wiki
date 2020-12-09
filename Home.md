@@ -30,6 +30,15 @@ Qui di seguito il sistema standard di gestione delle camere con l'API Mozilla.
 
 #### Screenshot
 
-La soluzione estratta da questa issue funziona. Il codice per ora è nella cartella esempi 
+La soluzione estratta da questa issue funziona. Il codice per ora è nella cartella esempi, e funziona con un marker Hiro.
 
 Screenshot not working correctly ----> [#358](https://github.com/jeromeetienne/AR.js/issues/358#issuecomment-716137205)
+
+***
+#### Gestione video
+
+[Questo](https://www.youtube.com/watch?v=5KjyTU07EHo) video illustra come gestire i video in AFrame con un componente per le funzioni di play/stop. Al momento sembra si stia sviluppando la funzione per integrare i video come texture nei gltf (vedi [qui](https://www.khronos.org/assets/uploads/developers/library/2018-gdc-webgl-and-gltf/glTF-Texture-Transmission-GDC_Mar18.pdf)) ma non è ancora implementata completamente.
+
+Per Europa Square quindi bisognerà posizionare i video in relazione al modello gltf temo. Quanto più vogliamo che la scena si componga in modo dinamico/parametrico, tanto più dovremo "comporla" con i valori di posizione dei tag html.
+
+***
